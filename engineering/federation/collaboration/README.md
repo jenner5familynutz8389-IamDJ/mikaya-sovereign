@@ -1,5 +1,8 @@
 # MIKAYA × ACT-Omega collaboration interface
 
+> **Mobile-edge continuity — 2026-11-28:** Device firmware and boot-slot selection are owner-local operations, independent of federation identities, transport, and grants. No slot is mandated by the collaboration interface. After an owner-managed update, require fresh runtime observations and independently validated evidence before resuming a previously approved scope. Historical captures, source builds, and software signatures alone do not establish current reachability, hardware attestation, peer admission, settlement, or firmware acceptance. Existing privacy boundaries and separate per-direction authorization remain unchanged. No private firmware, raw telemetry, credentials, or full ledgers belong in the public interface.
+
+
 This directory contains an executable collaboration port around the existing independent-node federation. It implements authenticated HTTP/2 and HTTP/1.1 over TLS 1.3, pinned peer keys, attenuating capability tokens, durable transaction receipts, security telemetry and resumable signed **public/Toybox** artifact transfer. Each side keeps its own identity, policy, issuer secret, journal and shutdown authority.
 
 The code is an unpaid bounded collaboration profile. An ACT model endpoint is not invented by this package. ACT compute continues through the original reviewed broker, reviewer report, owner grant and independent worker. The generic model-specific request/response adapter, bilateral ACT enrollment and hardware admission remain separate acceptance work.

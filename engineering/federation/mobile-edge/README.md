@@ -1,5 +1,8 @@
 # Owner-local mobile evidence and verified AHAVA resume
 
+> **Mobile-edge continuity — 2026-11-28:** Device firmware and boot-slot selection are owner-local operations, independent of federation identities, transport, and grants. No slot is mandated by the collaboration interface. After an owner-managed update, require fresh runtime observations and independently validated evidence before resuming a previously approved scope. Historical captures, source builds, and software signatures alone do not establish current reachability, hardware attestation, peer admission, settlement, or firmware acceptance. Existing privacy boundaries and separate per-direction authorization remain unchanged. No private firmware, raw telemetry, credentials, or full ledgers belong in the public interface.
+
+
 **F110 and Motorola normal-mode observations now have verified signed gateway captures; ACT admission remains HOLD.** Motorola's separate initial observation is also captured. All three proofs exercised runtime source `78a363fd516634cd12331810dbde6a938b157e1b`. See [`NATIVE_ACCEPTANCE_20261118.md`](NATIVE_ACCEPTANCE_20261118.md) for exact proof files, capture times, preservation checks and acceptance limits. These are owner-signed local observations, not TEE/OEM hardware attestation or bilateral ACT acceptance. This update builds on the existing MIKAYA node, signed ledger, verifier, thermal policy and AHAVA transport; publishing or copying source does not activate it.
 
 ## What changed

@@ -1,5 +1,8 @@
 # MIKAYA and ACT interoperability acceptance workset
 
+> **Mobile-edge continuity — 2026-11-28:** Device firmware and boot-slot selection are owner-local operations, independent of federation identities, transport, and grants. No slot is mandated by the collaboration interface. After an owner-managed update, require fresh runtime observations and independently validated evidence before resuming a previously approved scope. Historical captures, source builds, and software signatures alone do not establish current reachability, hardware attestation, peer admission, settlement, or firmware acceptance. Existing privacy boundaries and separate per-direction authorization remain unchanged. No private firmware, raw telemetry, credentials, or full ledgers belong in the public interface.
+
+
 This workset includes executable compatibility tests and an explicitly paired
 direct TLS service. It connects the existing MIKAYA signed JSON contract to a
 separate Python reference process, implements a restricted Macaroon V2

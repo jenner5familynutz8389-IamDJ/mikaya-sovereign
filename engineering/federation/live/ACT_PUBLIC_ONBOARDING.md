@@ -1,5 +1,8 @@
 # ACT-Omega independent mesh onboarding — public protocol
 
+> **Mobile-edge continuity — 2026-11-28:** Device firmware and boot-slot selection are owner-local operations, independent of federation identities, transport, and grants. No slot is mandated by the collaboration interface. After an owner-managed update, require fresh runtime observations and independently validated evidence before resuming a previously approved scope. Historical captures, source builds, and software signatures alone do not establish current reachability, hardware attestation, peer admission, settlement, or firmware acceptance. Existing privacy boundaries and separate per-direction authorization remain unchanged. No private firmware, raw telemetry, credentials, or full ledgers belong in the public interface.
+
+
 > Current source handoff (November 15, 2026): use [ACT_HANDOFF_CURRENT_20261115.md](ACT_HANDOFF_CURRENT_20261115.md) and its pinned manifest. The review-branch/PR pointers below describe the older setup; they do not describe current repository merge state or live ACT enrollment.
 
 This procedure allows a second owner to **request** a scoped federation grant. It does not automatically create a VPN link, wallet, administrative access, hardware attestation or permission to execute arbitrary code.
