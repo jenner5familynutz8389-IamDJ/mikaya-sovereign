@@ -73,7 +73,7 @@
     },
     {
       "path": "engineering/federation/collaboration/gateway-adapter.cjs",
-      "sha256": "da3a5b76b809fdf1899ae3b303a01f7d09b0396b0ad1499389b0a6bdb339c988"
+      "sha256": "b4ccf29fd2076b9f4b621af06806efcfe2396cc0bf7891ae4c46fe312d3455ec"
     },
     {
       "path": "engineering/federation/collaboration/install-termux.sh",
@@ -109,7 +109,7 @@
     },
     {
       "path": "engineering/federation/collaboration/tests/test_gateway.cjs",
-      "sha256": "f2e45974b755cd4080b54b2b2908c5690fabc315daca5c26641f270e5512568f"
+      "sha256": "c5a8a706daff7a61bebc1d74c433cbaaf42c89efe2db6f9a1011b2af2aa60a87"
     },
     {
       "path": "engineering/federation/collaboration/tests/test_protocol.cjs",

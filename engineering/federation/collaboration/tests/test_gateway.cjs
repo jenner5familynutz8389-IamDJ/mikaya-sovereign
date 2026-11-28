@@ -19,7 +19,7 @@ test('collaboration gateway integration over real TLS 1.3 sockets', { timeout: 9
   const observed = [];
   function recordRequest(req) {
     observed.push({ socket: req.stream?.session || req.socket, protocol: req.socket.getProtocol(), authorized: req.socket.authorized,
-      httpVersion: req.httpVersionMajor });
+      httpVersion: req.httpVersionMajor, resumed: req.socket.isSessionReused() });
   }
   server.server.on('request', recordRequest);
   const origin = () => `https://127.0.0.1:${server.address.port}/`;
@@ -63,6 +63,20 @@ test('collaboration gateway integration over real TLS 1.3 sockets', { timeout: 9
     assert.equal(two.result.settlementEnabled, false);
   });
 
+  await t.test('HTTP/1.1 reconnect repeats full mutual certificate authentication', async () => {
+    const grant = issue(), start = observed.length;
+    assert.equal((await h1.send(request(grant))).verified, true);
+    const first = observed.at(-1).socket;
+    assert.equal(observed.at(-1).resumed, false);
+    await new Promise(resolve => { first.once('close', resolve); first.destroy(); });
+    await new Promise(resolve => setTimeout(resolve, 100));
+    assert.equal((await h1.send(request(grant))).verified, true);
+    const second = observed.at(-1);
+    assert.notEqual(second.socket, first);
+    assert.equal(second.resumed, false);
+    assert.equal(second.authorized, true);
+    assert.equal(observed.length, start + 2);
+  });
   await t.test('TLS 1.2 and a TLS client without a certificate never reach HTTP dispatch', async () => {
     const c = config(lab.bDirectory), start = observed.length;
     async function rejectedHandshake(extra) {

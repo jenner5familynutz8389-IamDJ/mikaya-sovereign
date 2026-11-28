@@ -293,12 +293,14 @@ function createClient({directory, peerFingerprint, url, transport = 'h2'}) {
   const tlsOptions = {...initial.tls, minVersion: 'TLSv1.3', maxVersion: 'TLSv1.3', rejectUnauthorized: true};
   let session, agent, calibration, synchronization;
   if (transport === 'h2') { session = http2.connect(u.origin, tlsOptions); session.on('error', () => {}); }
-  else if (transport === 'http1') agent = new https.Agent({...tlsOptions, keepAlive: true, maxSockets: 1});
+  else if (transport === 'http1') agent = new https.Agent({...tlsOptions, keepAlive: true, maxSockets: 1, maxCachedSessions: 0});
   else fail('TRANSPORT_INVALID');
   const peerKey = publicRead(path.join(initial.config.federationDirectory, 'trust', peerFingerprint + '.pem'));
   function validateSocket(socket) {
     const current = load(directory);
-    const remoteCert = new crypto.X509Certificate(socket.getPeerCertificate(true).raw);
+    const rawCertificate = socket?.getPeerCertificate(true)?.raw;
+    if (!Buffer.isBuffer(rawCertificate) || !rawCertificate.length) fail('SERVER_PIN_DENIED');
+    const remoteCert = new crypto.X509Certificate(rawCertificate);
     if (!current.config.enabled || !current.config.peers[peerFingerprint]?.enabled || !current.node.peers[peerFingerprint]?.enabled ||
         !socket.authorized || socket.getProtocol() !== 'TLSv1.3' || Date.now() < Date.parse(remoteCert.validFrom) || Date.now() >= Date.parse(remoteCert.validTo) ||
         cap.keyBindingForCertificate(remoteCert.raw) !== current.config.peers[peerFingerprint].tlsBinding) fail('SERVER_PIN_DENIED');
