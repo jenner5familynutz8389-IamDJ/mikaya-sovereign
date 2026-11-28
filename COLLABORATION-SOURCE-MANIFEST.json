@@ -16,12 +16,16 @@
       "sha256": "a767b9c65d18805b5ee8d01e7abb543b33e41915098c17485ab0592e2246f271"
     },
     {
+      "path": "engineering/federation/collaboration/MOBILE_EDGE_TRANSITION_COMPATIBILITY.md",
+      "sha256": "9a49878766f7ab7afe5162300a7961daf17ffd270ebaa01b8be11f162ac7d025"
+    },
+    {
       "path": "engineering/federation/collaboration/OPERATIONS.md",
       "sha256": "594d35a0e5fc0f8aacdd4350f89ffb1a783f8929c76bdeb0747615c0e33d7784"
     },
     {
       "path": "engineering/federation/collaboration/README.md",
-      "sha256": "bda21e11fe1ab7c821f76c0543a27764d3f8dc4a95d5a74d43a642449cede826"
+      "sha256": "bc193e8de82dfb1057aa05924aed8f213d3ced5372ec93dae74e8f5ff91c1b0f"
     },
     {
       "path": "engineering/federation/collaboration/android-preflight.cjs",
