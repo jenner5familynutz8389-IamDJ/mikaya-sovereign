@@ -27,3 +27,7 @@ The [mobile-edge review update](engineering/federation/mobile-edge/README.md) ad
 See the [current source index](docs/CURRENT_SOURCE_INDEX_20261115.md) for the reviewed runtime, collaboration, Android input-contract and research sources. Repository publication, device acceptance and external partner admission remain separate recorded states.
 
 The [public source boundary](docs/oem/PUBLIC_GITHUB_SOURCE_BOUNDARY_20261115.md) records the intentional Android HOLD when private provenance or external AOSP/OEM inputs are unavailable.
+
+## Unified program continuity — 2026-12-01
+
+This repository is a component or reserved source surface of the wider MIKAYA-SOVEREIGN engineering program, not a claim of an independently completed product. A related owner-private development workstream is being reconciled with the existing shared architecture and interface boundaries. Components retain their individual qualification and acceptance gates before parent-system integration. Public updates disclose only approved interface-level status, not private implementations, internal mechanics, personal data, credentials or unpublished evidence. No new deployment, release acceptance or partner authorization is implied.
