@@ -1,0 +1,12 @@
+{
+  "schema": "mikaya.public-hybrid-tls-lab.v1",
+  "mode": "DISPOSABLE_LOOPBACK_FIXTURE",
+  "tls13": true,
+  "configuredGroup": "X25519MLKEM768",
+  "mutualAuthentication": true,
+  "wrongClientRejected": true,
+  "wrongServerRejected": true,
+  "classicalOnlyRejected": true,
+  "missingClientCertificateRejected": true,
+  "productionTransportChanged": false
+}

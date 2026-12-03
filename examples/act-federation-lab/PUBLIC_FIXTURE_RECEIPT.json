@@ -1,0 +1,16 @@
+{
+  "schema": "mikaya.public-lab.v1",
+  "mode": "DISPOSABLE_LOCAL_FIXTURE",
+  "checks": {
+    "invite": true,
+    "wrongPin": true,
+    "reply": true,
+    "replayedReply": true,
+    "dot": true,
+    "sha256": true,
+    "tamper": true,
+    "scope": true
+  },
+  "externalAdmission": false,
+  "paymentAuthorized": false
+}
