@@ -60,3 +60,7 @@ ACT builds and funds ACT's own wallet, on the owner-chosen Bitcoin network. A si
 Use the owner-approved repository contribution workflow for the relevant source revision: a PR on GitHub or an MR on GitLab. The current handoff distinguishes published source from the still-blocked GitHub update; a prepared bundle does not grant repository access. Source PRs require review, tests, minimized disclosures and owner approval; they do not enroll ACT's node or modify a running device. Do not place any device private-key, transaction signing secret, Google session, legal allegation, wallet address, personal identifier or internal network route in a public issue.
 
 **Dated evidence:** The older device report records MIKAYA F110/Motorola mutual TLS and 72 federation/Toybox/ledger tests plus 9 public evidence-brief tests. Those are MIKAYA's phones, not an ACT node, and were not rerun for this source handoff. The current selected-source run passed 25 tests. External ACT hardware/owner admission and live bilateral acceptance remain HOLD; current GitHub update access is a separate delivery blocker, not a claim that prior public source is unpublished.
+
+## December 3, 2026 — owner-run handoff and PQC readiness
+
+Use the [current collaborator configuration and signed review workflow](act-owner-handoff-20261203/README.md) and [PQC qualification](act-owner-handoff-20261203/PQC_MIGRATION.md). Existing independent admission requirements remain in force. No live ACT enrollment implied.
