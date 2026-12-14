@@ -1,0 +1,5 @@
+# MIKAYA post-reboot source continuity — 2026-12-14
+
+This is an interface-level engineering status update for the unified program. The native engineering foundation includes reboot-observed supervisory continuity, wireless mutual software identity verification, encrypted engineering-object distribution, qualified accounting and authorization components, recurring public-chain observation and authenticated fee-estimate exchange. These are individually scoped achievements, not integrated production release acceptance. Public interfaces distinguish historical evidence, live observations, resource admission, authorization, and actual settlement. No new production firmware, ownership/funds, payment, mint issuance, external hosting, or app/plugin acceptance is asserted. The full product, cross-source CI, native firmware and physical EEG integration remain open. Historical source evidence stays intact. No private credentials, financial identifiers, raw device evidence or unpublished implementation details are published here.
+
+Program context: [MIKAYA-SOVEREIGN](https://github.com/jenner5familynutz8389-IamDJ/mikaya-sovereign).
