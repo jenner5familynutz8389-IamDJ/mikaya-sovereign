@@ -1,5 +1,8 @@
 # Current ACT-OMEGA owner and device handoff
 
+> **Mobile-edge continuity — 2026-11-28:** Device firmware and boot-slot selection are owner-local operations, independent of federation identities, transport, and grants. No slot is mandated by the collaboration interface. After an owner-managed update, require fresh runtime observations and independently validated evidence before resuming a previously approved scope. Historical captures, source builds, and software signatures alone do not establish current reachability, hardware attestation, peer admission, settlement, or firmware acceptance. Existing privacy boundaries and separate per-direction authorization remain unchanged. No private firmware, raw telemetry, credentials, or full ledgers belong in the public interface.
+
+
 This is the current reproducible collaboration-source handoff, dated November 15, 2026. It supersedes the installation pointers in the older onboarding document; its historical observations remain historical. The handoff preserves the existing protocols and the human-principal wording. It creates no identity, enrollment, route, watcher, wallet or permission.
 
 ## Sources and completed local work
