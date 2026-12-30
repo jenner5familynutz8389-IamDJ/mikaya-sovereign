@@ -4,6 +4,8 @@ Public-source snapshot of the owner-controlled Sovereign Duty, Sentinel, AHAVA d
 
 ## Current project acceptance — December 30, 2026
 
+ACT-Omega is now retired from the native restart path, not an outstanding release dependency. Historical evidence is retained.
+
 This is the public-facing status of the single MIKAYA engineering program. Verified component acceptance is recorded separately from full product release.
 
 - Owner-developed kernel Full LTO linking and unsigned engineering boot-pair assembly are complete; device-trusted release signing and physical acceptance of the new firmware remain outstanding. No repeat kernel build is implied.
