@@ -1,6 +1,6 @@
 # Five X sources: verified claims, project relevance and adaptation record
 
-Recorded November 15, 2026 UTC, following the completed [Daybreak comparison in draft MR108](https://gitlab.com/iamdj1989-group/IamDJ1989-project/-/merge_requests/108). Sources remain in the owner’s supplied order. This record distinguishes upstream security fixes, historical reposts, research results, product documentation and measured project behavior.
+Recorded November 15, 2026 UTC, following the completed Daybreak comparison in draft MR108 (owner-private source reference). Sources remain in the owner’s supplied order. This record distinguishes upstream security fixes, historical reposts, research results, product documentation and measured project behavior.
 
 ## Results at a glance
 

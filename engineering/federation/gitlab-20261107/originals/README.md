@@ -7,7 +7,7 @@
 * **MIKAYA:** FOSSiBOT F110 Pro / Motorola two-brain architecture, Android 15 / MT6835 OEM governance, private AHAVA keys, Ed25519 peer allowlists, telemetry (schema `mikaya.f110.jitter-evidence-chain.v1`), MTG, event spine, and all current apps and websites.
 * **ACT-Omega:** independent hardware/software compute network, models, wallets, code, identity, and owner governance.
 * **Shared:** only out-of-band pinned public identities, one-time signed node hello, owner-approved telemetry digest, bounded task offer, seller-issued Lightning invoice, seller-confirmed settlement, scoped service credential, signed result digest receipt, and separately retained ledgers.
-* **Prohibited:** exchanging firmware-signing keys, LND admin macaroons, wallet seeds, private SD-card data, ADB/root/Shizuku or arbitrary remote shell; auto-pay; auto-flash; claims that an old Bitcoin mainnet transfer settles a new Lightning invoice.
+* **Prohibited:** exchanging firmware-signing keys, LND admin macaroons, wallet seeds, private SD-card data, privileged diagnostic or device-control access, or arbitrary remote shell; auto-pay; auto-flash; claims that an old Bitcoin mainnet transfer settles a new Lightning invoice.
 
 ## Existing MIKAYA interfaces that remain authoritative
 
@@ -68,3 +68,6 @@ The first `once` run may append a new observational record distinct from the man
 6. Keep OEM firmware/IMS/RIL patching in its own validated engineering track; never make M2M a firmware authority.
 
 **Status:** READY_TO_OBSERVE_PUBLIC_PEER, NOT_CONNECTED, NO_WALLET_SETTLEMENT, NO_REMOTE_EXECUTION, NO_OEM_FLASH.
+
+
+Public presentation note (2026-12-31 UTC): diagnostic access wording is neutralized in this public view. Exact historical provenance refers to the recorded source and historical commit, not this later presentation edit. Original record remains in owner-private custody.

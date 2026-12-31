@@ -36,7 +36,7 @@ The included OEM boot-debug image is not an established trusted debug-root route
 
 The Motorola's native USB ADB connection again matched the expected F110 target and observed `_b`, locked/green verified boot and completed Android boot. The immediate USB transport failure was the F110 returning to host/source roles; correcting it to device/sink restored the control route. USB host authorization and native ADB command access are separate from protected partition write authority.
 
-The existing Shizuku command path provides UID2000(shell), not kernel root. Actual read and read/write opens of `super` and `boot_a` were denied. No protected repair write or stock DA storage session is established. Container root, a USB permission grant and an OEM archive do not themselves supply that capability.
+Existing owner-authorized local diagnostic access does not provide kernel root. Actual read and read/write opens of `super` and `boot_a` were denied. No protected repair write or stock DA storage session is established. Container root, a USB permission grant and an OEM archive do not themselves supply that capability.
 
 The remaining repair work is a validated data-retaining privileged/OEM service route; fresh geometry, all metadata copies and static-component readback; complete logical data/tree/FEC and boot-dependency verification; and an exact bounded apply transaction with readback. It must preserve userdata/FBE credentials, working B, the third metadata slot, NV, GPT and preloader. A compatible full signed repair OTA remains another possible route. Repeating the old slot flip alone does not rebuild a coherent A view.
 
