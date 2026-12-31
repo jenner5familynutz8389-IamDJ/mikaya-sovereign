@@ -14,6 +14,8 @@ This is the public-facing status of the single MIKAYA engineering program. Verif
 - Native machine-to-machine payment authorization and accounting source integration has progressed, including scoped L402 credentials, independently verified settlement inputs and a single current distribution policy. Actual production wallet funding, live settlement, recipient-specific payout and commercial release have not been demonstrated.
 - Historical closed source corrections are not current failures. Retired external partner scope is not a deployment prerequisite. Resource, device-trust, verification and consent checks remain enforced.
 
+Optional diagnostic adapters may be suggested only when needed for an authorized diagnostic task. They are not a default product or OEM release prerequisite; verified outcomes and vendor-supported compatibility requirements remain the basis for acceptance. Public reporting stays at the interface and outcome level.
+
 No private account data, payment credentials, firmware blobs, unpublished engineering material or claimed OEM accreditation are included in this update.
 
 ## Historical two-device qualification
