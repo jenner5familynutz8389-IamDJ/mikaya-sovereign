@@ -77,3 +77,7 @@ The current status register remains the [project README](../README.md). Its comp
 This document is the approved public architecture and interface-level transition description. Private implementation details, account data, signing material, partner credentials, telemetry, device-specific restricted materials and unpublished evidence remain private. Public availability of source does not itself authorize device access, participant enrollment, third-party data capture or financial operations.
 
 A completed source build is an engineering milestone. A completed hardware-backed release is a distinct, evidence-supported outcome.
+
+## Versioned transition documents — v2027.001
+
+The [versioned architecture entry](MIKAYA_TURNKEY_ARCHITECTURE_v2027.001.md) links this canonical design to the [transition checklist](MIKAYA_TRANSITION_CHECKLIST_v2027.001.md), [immediate stabilization operations](MIKAYA_IMMEDIATE_STABILIZATION_v2027.001.md), [public release notes](MIKAYA_PUBLIC_RELEASE_NOTES_v2027.001.md), and [Amendment 44 mapping](MIKAYA_AMENDMENT44_MAPPING_v2027.001.md).
