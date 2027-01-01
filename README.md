@@ -8,6 +8,8 @@ Public-source snapshot of the owner-controlled Sovereign Duty, Sentinel, AHAVA d
 
 [Read the complete owner-defined architecture and release transition](docs/MIKAYA_TURNKEY_ARCHITECTURE.md). The existing program integrates its 21 workstreams in that order while retaining their independent evidence and scope. The transition covers native continuity, portable higher layers, device-trusted firmware and the final operational release. Current accepted components remain accepted; the fully bootable successor firmware and final release seal have not yet been established. Publication of architecture is not firmware deployment or evidence of external adoption.
 
+The [v2027.001 transition set](docs/MIKAYA_TURNKEY_ARCHITECTURE_v2027.001.md) includes the concrete checklist, stabilization operations, scoped release notes and Amendment 44 mapping. This is a documentation and source-transition version, not a completed OS release or installable firmware claim.
+
 ## Current project acceptance — December 30, 2026
 
 ACT-Omega is now retired from the native restart path, not an outstanding release dependency. Historical evidence is retained.
