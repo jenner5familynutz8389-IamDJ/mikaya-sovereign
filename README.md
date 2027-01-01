@@ -2,6 +2,12 @@
 
 Public-source snapshot of the owner-controlled Sovereign Duty, Sentinel, AHAVA distribution and signed event-spine project.
 
+## Governing turnkey architecture and transition — January 1, 2027
+
+**מ → י → כ → א → י → א** — Mem, the living kernel; Yod, the working hand; Kaf, the sovereignty gate; Aleph, the original identity; returning Yod, continuous work; and final Aleph, the same-root operational seal.
+
+[Read the complete owner-defined architecture and release transition](docs/MIKAYA_TURNKEY_ARCHITECTURE.md). The existing program integrates its 21 workstreams in that order while retaining their independent evidence and scope. The transition covers native continuity, portable higher layers, device-trusted firmware and the final operational release. Current accepted components remain accepted; the fully bootable successor firmware and final release seal have not yet been established. Publication of architecture is not firmware deployment or evidence of external adoption.
+
 ## Current project acceptance — December 30, 2026
 
 ACT-Omega is now retired from the native restart path, not an outstanding release dependency. Historical evidence is retained.
